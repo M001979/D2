@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dream Garage</title>
+<meta name="description" content="Pick a car, then build it your way: wraps, rims, engine tune and body kits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <h1>Dream Garage</h1>
+    <p class="tag">Pick a car, then build it your way.</p>
+  </header>
+
+  <div class="row-label" id="lbBrand">Brand</div>
+  <div class="brands" id="brands" role="group" aria-labelledby="lbBrand"></div>
+  <div class="row-label" id="lbModel">Model</div>
+  <div class="models" id="models" role="group" aria-labelledby="lbModel"></div>
+
+  <div class="main">
+    <section class="left" aria-label="Your build">
+      <div class="carhead">
+        <h2 id="carTitle"></h2>
+        <p id="carSub"></p>
+      </div>
+      <div class="stage" id="stage" data-bg="studio">
+        <svg id="car" viewBox="0 0 800 320" role="img" aria-label="Side view of your customised car"></svg>
+      </div>
+      <div class="stats" id="stats"></div>
+      <div class="actions">
+        <div class="budget">Mod budget (approx.)<b id="budget"></b></div>
+        <div class="btns">
+          <button type="button" class="btn" id="btnRandom">Random build</button>
+          <button type="button" class="btn" id="btnReset">Reset</button>
+          <button type="button" class="btn primary" id="btnCopy">Copy build sheet</button>
+        </div>
+      </div>
+      <pre class="summary" id="summary" hidden></pre>
+      <p class="note">Figures are approximate and for fun. Tuning gains and prices are indicative, not quotes. Cars are drawn as generic body shapes, not exact factory designs.</p>
+    </section>
+
+    <aside class="right">
+      <div class="panel">
+        <div class="tabs" id="tabs" role="tablist" aria-label="Modification categories"></div>
+        <div id="panels"></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
